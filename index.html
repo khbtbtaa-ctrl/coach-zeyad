@@ -120,35 +120,7 @@ document.querySelectorAll('.choose').forEach(button=>button.addEventListener('cl
 select.addEventListener('change',()=>syncSelection(select.value));
 document.getElementById('continueBtn').addEventListener('click',()=>document.getElementById('contact').scrollIntoView({behavior:'smooth'}));
 const form=document.getElementById('requestForm'),statusBox=document.getElementById('formStatus'),submitBtn=document.getElementById('submitBtn');
-form.addEventListener('submit',async e=>{
- e.preventDefault();
- statusBox.className='status';
- submitBtn.disabled=true;
- submitBtn.textContent=document.documentElement.lang==='ar'?'جاري إرسال الطلب...':'Sending request...';
- const controller=new AbortController();
- const timeout=setTimeout(()=>controller.abort(),20000);
- try{
-  const payload=Object.fromEntries(new FormData(form).entries());
-  const r=await fetch('https://formsubmit.co/ajax/mo343278@gmail.com',{
-   method:'POST',
-   body:JSON.stringify(payload),
-   headers:{'Content-Type':'application/json','Accept':'application/json'},
-   signal:controller.signal
-  });
-  const data=await r.json();
-  if(!r.ok || data.success!== 'true' && data.success!==true) throw new Error(data.message||'Submission failed');
-  statusBox.textContent=document.documentElement.lang==='ar'?'تم إرسال طلبك بنجاح. الكابتن هيتواصل معاك قريباً على واتساب.':'Your request was sent successfully. Coach Zeyad will contact you on WhatsApp soon.';
-  statusBox.className='status ok';
-  form.reset();
-  syncSelection('');
- }catch(err){
-  statusBox.textContent=err.name==='AbortError'?(document.documentElement.lang==='ar'?'استغرق الإرسال وقتاً طويلاً. حاول مرة أخرى.':'The request timed out. Please try again.'):(document.documentElement.lang==='ar'?'تعذر إرسال الطلب. تأكد من تفعيل البريد في FormSubmit وحاول مرة أخرى.':'Could not send the request. Check FormSubmit email activation and try again.');
-  statusBox.className='status err';
- }finally{
-  clearTimeout(timeout);
-  submitBtn.disabled=false;
-  submitBtn.textContent=document.documentElement.lang==='ar'?'إرسال طلب الاشتراك ↗':'Send Coaching Request ↗';
- }
-});
+// FormSubmit handles the first submission directly so the email can be activated.
+
 </script>
 </body></html>
