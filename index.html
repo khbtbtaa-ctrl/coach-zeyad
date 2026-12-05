@@ -39,6 +39,89 @@ footer{border-top:1px solid #ffffff18;padding:24px 0;color:#8c9580;font-size:10p
 .faq{background:#10140c;border-top:1px solid #ffffff12}.faq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.faq details{padding:20px;background:#171d12;border:1px solid #ffffff17}.faq summary{font-weight:900;font-size:13px;cursor:pointer;color:var(--white)}.faq summary::marker{color:var(--lime)}.faq details p{font-size:12px;line-height:1.9;color:var(--muted);margin:13px 0 0}
 body[dir="rtl"]{font-family:Cairo,Arial,sans-serif}body[dir="rtl"] .value-item{grid-template-columns:38px 1fr}body[dir="rtl"] .faq summary{text-align:right}body[dir="rtl"] .price{text-align:left}body[dir="rtl"] .coach-photo-caption{right:auto;left:20px}
 @media(max-width:800px){.value-grid{grid-template-columns:repeat(2,1fr);row-gap:20px}.faq-grid{grid-template-columns:1fr}nav{gap:10px}.lang-switch{padding:8px 10px}}
+
+/* Premium gym refresh */
+:root{
+ --bg:#08090b;
+ --panel:#14171b;
+ --panel2:#1c2025;
+ --lime:#d8b45a;
+ --white:#f7f5ef;
+ --muted:#a8a49a;
+ --line:rgba(216,180,90,.28);
+}
+body{
+ background:
+  radial-gradient(ellipse at 50% 0%,rgba(216,180,90,.075),transparent 34rem),
+  var(--bg);
+}
+header{border-bottom-color:rgba(216,180,90,.18)}
+.brand span,h1 span,.lime,.kicker,.photo-label,.coach-photo-caption,
+.tag,.price,.features li:before,.step b,.coach-points b,
+.contact-mini{color:var(--lime)}
+.btn{
+ background:linear-gradient(135deg,#e7c875,#bd9140);
+ color:#111;
+ border-radius:7px;
+ box-shadow:0 8px 24px rgba(216,180,90,.13);
+}
+.btn:hover{background:linear-gradient(135deg,#f0d995,#d0a44e)}
+.outline{border-color:rgba(216,180,90,.42);border-radius:7px}
+.hero-photo,.coach-photo{border-color:var(--line);box-shadow:0 22px 65px #000b,0 0 40px rgba(216,180,90,.07)}
+.ticker{border-color:var(--line);color:var(--lime)}
+.plan{background:linear-gradient(145deg,#1b1e22,#101215);border-color:#ffffff20;border-radius:10px}
+.plan.featured{border-color:var(--lime)}
+.plan:hover,.plan.selected{box-shadow:0 14px 36px rgba(216,180,90,.1)}
+.how,.value-strip,.faq{background:#101317}
+.step{border-top-color:var(--lime)}
+.apply-grid{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ gap:25px;
+ max-width:100%;
+}
+.apply-copy{
+ width:min(100%,760px);
+ text-align:center;
+}
+.apply-copy h2{font-size:clamp(38px,5vw,58px);margin:10px 0}
+.apply-copy p{max-width:600px;margin:0 auto}
+.apply-copy .kicker{justify-content:center}
+.apply-copy .kicker:before{display:none}
+form{
+ width:min(100%,650px);
+ margin:0 auto;
+ padding:clamp(22px,4vw,38px);
+ border:1px solid rgba(216,180,90,.38);
+ border-radius:13px;
+ background:linear-gradient(150deg,#191c20,#101215);
+ box-shadow:0 24px 70px #0009,0 0 45px rgba(216,180,90,.06);
+}
+.form-title{text-align:center;font-size:28px}
+.form-sub{text-align:center;margin-bottom:26px}
+.field input,.field select{
+ border-radius:7px;
+ padding:15px 14px;
+ background:#0b0d10;
+ border-color:#ffffff24;
+}
+.field input:focus,.field select:focus{border-color:var(--lime);box-shadow:0 0 0 3px rgba(216,180,90,.09)}
+.field label{font-size:12px}
+.submit{margin-top:5px;min-height:52px;font-size:14px}
+.fine{text-align:center}
+.selection-bar{border-color:var(--line);border-radius:8px}
+.faq details{border-radius:8px;background:#171a1e}
+.lang-switch{border-color:var(--lime);color:var(--lime);border-radius:7px}
+.lang-switch:hover{background:var(--lime);color:#111}
+.wa-float{box-shadow:0 8px 28px #000b}
+footer{border-top-color:rgba(216,180,90,.2)}
+@media(max-width:800px){
+ .apply-grid{gap:20px}
+ .apply-copy h2{font-size:42px}
+ form{width:100%}
+}
+
 </style>
 </head>
 <body>
