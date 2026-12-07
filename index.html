@@ -31,9 +31,9 @@ section{padding:110px 0;position:relative}
 header.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdrop-filter .3s}
 header.top.on{background:rgba(8,5,6,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:20px}
-.logo{display:flex;align-items:center;gap:12px;font-family:var(--head);font-weight:900;font-size:21px;line-height:1.1}
+.logo{display:flex;align-items:center;gap:12px;font-family:Arial,sans-serif;font-weight:900;font-size:20px;line-height:1;letter-spacing:.08em;text-align:left}
 .logo svg{width:52px;height:46px;color:#fff;flex:none;filter:drop-shadow(0 0 7px rgba(212,17,43,.22))}
-.logo small{display:block;font-size:11px;letter-spacing:.2em;color:var(--muted);font-weight:700}
+.logo small{display:block;font-size:12px;letter-spacing:.18em;color:#fff;font-weight:900;margin-top:4px}
 nav.links{display:flex;gap:30px;font-family:var(--head);font-weight:700;font-size:16px}
 nav.links a{opacity:.75}nav.links a:hover{opacity:1;color:var(--red)}
 .burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
@@ -162,7 +162,7 @@ footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:14px;b
 </svg>
 
 <header class="top" id="hd"><div class="wrap">
-  <a class="logo" href="#top"><svg class="i"><use href="#z"/></svg><span>كوتش زياد<small>ZIAD COACH</small></span></a>
+  <a class="logo" href="#top" aria-label="Coach Zeyad"><svg class="i"><use href="#z"/></svg><span><span style="display:block;color:#d4112b">COACH</span><small>ZEYAD</small></span></a>
   <nav class="links" id="nv"><a href="#how">كيف نبدأ</a><a href="#packages">الباقات</a><a href="#contact">تواصل</a></nav>
   <div class="head-actions"><button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button><a class="btn" href="#contact">ابدأ الآن ←</a></div>
   <button class="burger" id="bg" aria-label="القائمة"><span></span></button>
@@ -178,7 +178,7 @@ footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:14px;b
     <div class="mini"><div><strong>خطة</strong><small>على مقاسك</small></div><div><strong>متابعة</strong><small>مستمرة</small></div><div><strong>هدفك</strong><small>أولويتنا</small></div></div>
   </div>
   <div class="stage">
-    <div class="z"><svg class="i"><use href="#z"/></svg></div>
+    <div class="z-letter" aria-label="Z">Z</div><div class="z-caption">Z اختصار<br><span>زياد علام</span></div>
   
   </div>
 </div></div>
