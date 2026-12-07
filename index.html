@@ -260,13 +260,15 @@ function setLanguage(lang){
  currentLang=lang;const en=lang==="en";
  document.documentElement.lang=lang;document.documentElement.dir=en?"ltr":"rtl";document.body.dir=en?"ltr":"rtl";
  document.getElementById("langToggle").textContent=en?"عربي":"EN";
- document.querySelectorAll("body *").forEach(el=>{
-  if(el.children.length===0 && el.tagName!=="SCRIPT" && el.tagName!=="STYLE"){
-   const raw=el.textContent.trim();
-   if(en && translations[raw])el.textContent=translations[raw];
-   else if(!en){const back=Object.keys(translations).find(k=>translations[k]===raw);if(back)el.textContent=back;}
-  }
- });
+ const reverse=Object.fromEntries(Object.entries(translations).map(([ar,eng])=>[eng,ar]));
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ while(walker.nextNode()){
+  const node=walker.currentNode;
+  if(node.parentElement.closest("script,style"))continue;
+  const raw=node.nodeValue.trim();if(!raw)continue;
+  const translated=en?translations[raw]:reverse[raw];
+  if(translated)node.nodeValue=node.nodeValue.replace(raw,translated);
+ }
  document.querySelectorAll("input[placeholder]").forEach(el=>{if(en)el.dataset.arPlaceholder??=el.placeholder;el.placeholder=en?(placeholders[el.dataset.arPlaceholder]||el.dataset.arPlaceholder):el.dataset.arPlaceholder||el.placeholder});
  const opts=document.querySelectorAll("#packageSelect option");
  opts.forEach(o=>{if(en){o.dataset.arText??=o.textContent;o.textContent=selectOptions[o.dataset.arText]||o.dataset.arText}else if(o.dataset.arText)o.textContent=o.dataset.arText});
