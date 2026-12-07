@@ -242,6 +242,33 @@ footer{background:#070809;border-top:1px solid #34383c}
  .feature,.plan{border-radius:4px 18px 4px 18px}
  .statement,.form-card{border-radius:4px 22px 4px 22px}
 }
+
+/* Subtle illuminated bronze for all primary actions */
+.btn:not(.ghost){
+ background:linear-gradient(135deg,#d2a16d 0%,#b77c48 48%,#936039 100%);
+ color:#17110c;border:1px solid #dfb487;
+ box-shadow:0 5px 16px #0008,0 0 13px #bd89552b,inset 0 1px 0 #ffe0bd80;
+ text-shadow:0 1px #ffffff20;
+ transition:transform .22s ease,box-shadow .22s ease,filter .22s ease,background .22s ease
+}
+.btn:not(.ghost):hover{
+ background:linear-gradient(135deg,#e0b17f 0%,#c58b58 52%,#a66d3e 100%);
+ border-color:#f0c79d;
+ box-shadow:0 7px 20px #0009,0 0 19px #d29a633d,inset 0 1px 0 #fff0d080;
+ filter:brightness(1.04);transform:translateY(-2px)
+}
+.btn.ghost{
+ background:linear-gradient(145deg,#1c1b19,#111213);
+ color:#d9b18a;border:1px solid #8c6545;
+ box-shadow:0 4px 14px #0008,inset 0 1px #ffffff0b;
+ transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background .22s ease
+}
+.btn.ghost:hover{
+ background:linear-gradient(145deg,#30251c,#171513);
+ color:#f0c69d;border-color:#c18a58;
+ box-shadow:0 6px 18px #0009,0 0 14px #bd89552b;
+ transform:translateY(-2px)
+}
 </style>
 </head>
 <body>
