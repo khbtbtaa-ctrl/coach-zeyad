@@ -87,6 +87,161 @@ footer{background:#04070d;border-top-color:#1e3048}
 .wa{box-shadow:0 0 14px #20c768,0 0 32px #20c76866,0 8px 25px #0009}
 @media(max-width:850px){.visual{transform:none;height:470px}.hero{padding-top:35px}.hero:before{top:4%;left:0;font-size:27vw}}
 @media(max-width:520px){.visual{height:390px}.visual-label{padding:13px 14px}.feature{min-height:220px}.feature-icon{width:54px;height:54px}.feature b{top:26px;left:23px}.gym-cta{width:100%}}
+
+/* FINAL DIRECTION: matte graphite / charcoal / steel */
+:root{
+ --bg:#090a0c;--surface:#141619;--surface2:#1c2024;
+ --text:#f1f1ef;--muted:#a4a7a9;--gold:#c4c7c9;
+ --line:#34383c;--electric:#c4c7c9;--electric-soft:#e0e2e3;
+ --max:1180px
+}
+html{background:#090a0c}
+body{
+ background:
+  radial-gradient(ellipse at 78% 9%,#343a4030 0,transparent 34%),
+  radial-gradient(ellipse at 8% 58%,#24292e24 0,transparent 38%),
+  linear-gradient(145deg,#090a0c,#101214 48%,#08090a);
+ color:#f1f1ef
+}
+header{background:#0b0d0fee;border-bottom:1px solid #34383c;box-shadow:0 10px 35px #0009}
+.brand span,.links a:hover,.eyebrow,h1 span,.accent,.hero-stats strong,
+.visual-label span,.plan-index,.step b{color:#c4c7c9}
+.lang{border-color:#555b60;color:#e1e2e2}
+.btn{
+ background:linear-gradient(145deg,#d5d7d8,#9da2a6);
+ color:#101214;border:1px solid #e1e3e4;
+ box-shadow:0 9px 24px #0008, inset 0 1px #ffffff80;
+ border-radius:7px
+}
+.btn:hover{background:linear-gradient(145deg,#f0f1f1,#b8bdc0);border-color:#f0f1f1;box-shadow:0 12px 28px #000a;transform:translateY(-2px)}
+.btn.ghost{background:#171a1d;color:#e6e7e7;border-color:#5a6065;box-shadow:none}
+.btn.ghost:hover{background:#303539;color:#fff;border-color:#858b90}
+.hero{padding-top:68px;padding-bottom:92px;gap:clamp(30px,5vw,72px)}
+.hero:before{content:"STRENGTH";color:#ffffff06;letter-spacing:-10px}
+.hero-copy:before{background:radial-gradient(ellipse at 50% 42%,#777e8420,transparent 70%)}
+.eyebrow:before{background:linear-gradient(90deg,#aeb3b7,transparent)}
+h1 span,.accent{text-shadow:0 0 30px #d9dddf16}
+.lead{color:#b4b7b9}
+.hero-stats{border-color:#363a3e}
+.visual{
+ height:590px;overflow:hidden;isolation:isolate;
+ border:1px solid #656b70;
+ border-radius:64px 16px 64px 16px;
+ background:#15191d;
+ box-shadow:0 28px 65px #000c,0 0 0 1px #ffffff0a,0 22px 60px #aeb4ba14;
+ transform:perspective(1200px) rotateY(-1deg)
+}
+.visual:before{
+ z-index:-1;inset:-24px;
+ background:radial-gradient(ellipse at 50% 50%,#d4d9dd28 0%,#aeb5bb12 42%,transparent 72%);
+ filter:blur(34px)
+}
+.visual img{
+ border-radius:inherit;filter:grayscale(.18) saturate(.62) contrast(1.08) brightness(.92);
+ object-position:center 48%
+}
+.visual:after{
+ border-radius:inherit;inset:38% 0 0;
+ background:linear-gradient(0deg,#080a0cf2 0%,#0b0d0e88 35%,transparent 100%)
+}
+.visual-label{
+ right:24px;bottom:24px;left:24px;padding:18px 20px;
+ border-left:2px solid #bfc3c6;
+ background:linear-gradient(90deg,#090b0ddd,#090b0d00);
+ border-radius:0 0 0 28px
+}
+.marquee{
+ background:linear-gradient(90deg,#171a1d,#303438,#171a1d);
+ color:#e5e6e6;border-block:1px solid #454a4e;
+ box-shadow:inset 0 1px #ffffff10
+}
+.marquee span{color:#bfc3c6}
+.section{position:relative}
+.section-head h2{letter-spacing:-1.2px}
+.about-card,.feature,.step,.faq details{
+ background:linear-gradient(145deg,#1b1e21,#111416);
+ border:1px solid #363b3f;box-shadow:0 18px 40px #0008
+}
+.about-card:after{background:#c5cbd012}
+.statement{
+ background:linear-gradient(145deg,#292e32,#111416 78%);
+ border:1px solid #555b60;
+ box-shadow:inset 0 1px #ffffff12,0 22px 45px #0009;
+ border-radius:4px 28px 4px 28px
+}
+.statement strong{color:#c4c7c9;text-shadow:0 0 28px #ffffff18}
+.features{
+ background:linear-gradient(180deg,#0c0e10,#15181a 52%,#0b0d0f);
+ border-block:1px solid #2e3236
+}
+.feature{
+ background:linear-gradient(145deg,#202427,#121517);
+ border:1px solid #3b4145;border-radius:5px 24px 5px 24px;
+ box-shadow:0 18px 40px #0009
+}
+.feature:hover{transform:translateY(-5px);border-color:#92999e;box-shadow:0 24px 48px #000b,0 0 22px #d4d8dc0b}
+.feature-icon{
+ border:1px solid #62696e;background:linear-gradient(145deg,#343a3f,#171b1e);
+ color:#d5d8da;box-shadow:inset 0 1px #ffffff14,0 10px 25px #0009;
+ border-radius:16px 5px 16px 5px
+}
+.feature b{color:#777e83}
+.feature h3{color:#f0f0ef}
+.feature p{color:#aeb2b5}
+.packages{
+ background:radial-gradient(ellipse at 50% 0%,#aeb4ba0d,transparent 50%),#090b0d
+}
+.plan{
+ background:linear-gradient(145deg,#202427,#111416);
+ border:1px solid #41474b;border-radius:5px 24px 5px 24px;
+ box-shadow:0 20px 45px #0009
+}
+.plan:hover{border-color:#aeb4b8;box-shadow:0 26px 52px #000c;transform:translateY(-5px)}
+.plan.featured{
+ background:linear-gradient(145deg,#343a3f 0%,#202427 52%,#111416 100%);
+ border:1px solid #9da3a7;color:#f2f2f0;
+ box-shadow:0 24px 55px #000c,inset 0 1px #ffffff1a;
+ transform:translateY(-8px)
+}
+.featured .plan-index,.featured .period,.featured li{color:#e1e3e4}
+.featured .period{border-color:#5b6267}
+.featured li:before{color:#d5d8da}
+.plan-index{color:#c3c7ca}
+.plan .btn,.featured .btn{
+ background:linear-gradient(145deg,#d5d7d8,#9da2a6);
+ border-color:#e1e3e4;color:#101214
+}
+.plan .btn:hover,.featured .btn:hover{background:#f0f1f1;color:#08090a}
+.application{
+ background:radial-gradient(ellipse at 10% 50%,#aeb4ba10,transparent 55%),
+ linear-gradient(135deg,#171a1d,#0b0d0f)
+}
+.form-card{
+ background:linear-gradient(145deg,#202427,#101315);
+ border:1px solid #4a5055;border-radius:5px 28px 5px 28px;
+ box-shadow:0 25px 55px #000c
+}
+.field input,.field select{background:#111517;border:1px solid #41484d;color:#f1f1ef;border-radius:5px}
+.field input:focus,.field select:focus{border-color:#b5bbc0;box-shadow:0 0 0 3px #d9dfe20d}
+.field input::placeholder{color:#858c91}
+.step{border-top:2px solid #aeb4b8;border-radius:4px 18px 4px 18px}
+.step b{color:#c4c7c9}
+.faq details{border-radius:5px 18px 5px 18px}
+.faq summary::marker{color:#c4c7c9}
+footer{background:#070809;border-top:1px solid #34383c}
+.wa{box-shadow:0 0 12px #20c76888,0 8px 25px #0009}
+@media(max-width:850px){
+ .hero{padding-top:34px}
+ .visual{height:470px;width:min(100%,600px);transform:none;border-radius:48px 13px 48px 13px}
+ .plan.featured{transform:none}
+}
+@media(max-width:520px){
+ .visual{height:390px;border-radius:36px 10px 36px 10px}
+ .visual img{border-radius:inherit}
+ .visual-label{right:14px;bottom:14px;left:14px;padding:13px 15px}
+ .feature,.plan{border-radius:4px 18px 4px 18px}
+ .statement,.form-card{border-radius:4px 22px 4px 22px}
+}
 </style>
 </head>
 <body>
