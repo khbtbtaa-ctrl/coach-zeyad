@@ -32,7 +32,7 @@ header.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,ba
 header.top.on{background:rgba(8,5,6,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:20px}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:900;font-size:18px;line-height:1.1}
-.logo .brand-mark{width:58px;height:58px;flex:none;filter:drop-shadow(0 0 9px rgba(212,17,43,.25))}
+.logo svg{width:58px;height:50px;color:#fff;flex:none;filter:drop-shadow(0 0 8px rgba(212,17,43,.28))}
 .logo small{display:block;font-size:10px;letter-spacing:.2em;color:var(--muted);font-weight:700}
 nav.links{display:flex;gap:30px;font-family:var(--head);font-weight:700;font-size:16px}
 nav.links a{opacity:.75}nav.links a:hover{opacity:1;color:var(--red)}
@@ -58,14 +58,12 @@ body[dir="ltr"]{font-family:Arial,sans-serif}body[dir="ltr"] .hero .wrap{directi
 .mini div:first-child{padding-inline-start:0;border:0}
 .mini strong{display:block;font-family:var(--head);font-weight:900;font-size:36px;line-height:1.3}
 .mini small{color:var(--muted);font-size:14px}
-.stage{position:relative;aspect-ratio:4/5;max-width:520px;width:100%;margin-inline:auto}
-.stage .monogram{position:absolute;inset:14% 2%;width:96%;height:72%;display:block;overflow:visible;filter:drop-shadow(0 18px 24px rgba(212,17,43,.16))}
-/* ضع صورة الكوتش بدون خلفية (PNG) هنا */
-.stage .slot{position:absolute;inset:6% 12% 0;border:2px dashed rgba(255,255,255,.35);border-radius:24px;background:rgba(0,0,0,.35);display:grid;place-items:center;text-align:center;color:#fff;font-family:var(--head);font-weight:700}
-.stage .slot small{display:block;font-family:var(--body);font-weight:400;color:var(--muted);font-size:14px}
-.stage img{position:absolute;inset:5% 0 0;width:100%;height:95%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 24px 36px rgba(212,17,43,.22))}.stage .coach-photo{border-radius:42px 42px 42px 10px;overflow:hidden;clip-path:inset(0 round 42px 42px 42px 10px);transform:translateY(18px)}
-.name{position:absolute;bottom:12%;inset-inline-start:-4%;font-family:var(--head);font-weight:900;font-size:28px;line-height:1.2}
-.name small{display:block;font-family:var(--body);font-weight:300;font-size:13px;color:var(--muted)}
+.stage{position:relative;display:grid;place-items:center;max-width:520px;width:100%;margin-inline:auto;min-height:420px}
+.stage .hero-logo{display:block;width:min(100%,470px);height:auto;object-fit:contain}
+.coach-photo-section{padding:42px 0 90px;background:var(--bg)}
+.coach-photo-section .wrap{display:flex;justify-content:center}
+.coach-photo-section img{display:block;width:min(100%,560px);height:auto;object-fit:contain}
+@media(max-width:860px){.stage{min-height:300px}.stage .hero-logo{width:min(86%,360px)}}
 
 /* video */
 .vid{display:flex;align-items:center;gap:18px;max-width:560px;margin:0 auto;padding:18px 22px;border:1.5px solid var(--line);border-radius:20px;background:var(--card);font-family:var(--head);font-weight:700}
@@ -163,7 +161,7 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}*,*::before,*::after{box-s
 </svg>
 
 <header class="top" id="hd"><div class="wrap">
-  <a class="logo" href="#top"><svg class="brand-mark" viewBox="0 0 200 200" role="img" aria-label="ZA"><path d="M22 20H178L145 64H93L42 143H112L86 180H18L30 150L106 64H22Z" fill="#e1162d"/><path d="M105 83L137 44L190 180H148L119 108L85 180H42L78 112Z" fill="#e1162d"/></svg><span>كوتش زياد<small>ZIAD COACH</small></span></a>
+  <a class="logo" href="#top"><svg class="i"><use href="#z"/></svg><span>كوتش زياد<small>ZIAD COACH</small></span></a>
   <nav class="links" id="nv"><a href="#how">كيف نبدأ</a><a href="#packages">الباقات</a><a href="#contact">تواصل</a></nav>
   <div class="head-actions"><button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button><a class="btn" href="#contact">ابدأ الآن ←</a></div>
   <button class="burger" id="bg" aria-label="القائمة"><span></span></button>
@@ -179,12 +177,12 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}*,*::before,*::after{box-s
     <div class="mini"><div><strong>خطة</strong><small>على مقاسك</small></div><div><strong>متابعة</strong><small>مستمرة</small></div><div><strong>هدفك</strong><small>أولويتنا</small></div></div>
   </div>
   <div class="stage">
-    <img class="coach-photo" src="coach-zeyad-new.webp" alt="كوتش زياد" loading="eager">
+    <img class="hero-logo" src="za-logo.png" alt="شعار Z+A" loading="eager">
   
   </div>
 </div></div>
 
-
+<section class="coach-photo-section" aria-label="صورة الكوتش"><div class="wrap"><img src="coach-zeyad-full.webp" alt="كوتش زياد"></div></section>
 
 <div class="bb"><svg class="i"><use href="#db"/></svg></div>
 
