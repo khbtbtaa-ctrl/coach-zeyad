@@ -32,7 +32,7 @@ header.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,ba
 header.top.on{background:rgba(8,5,6,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:20px}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:900;font-size:18px;line-height:1.1}
-.logo svg{width:62px;height:54px;color:#fff;flex:none;filter:drop-shadow(0 0 9px rgba(212,17,43,.32))}
+.logo svg{width:58px;height:50px;color:#fff;flex:none;filter:drop-shadow(0 0 8px rgba(212,17,43,.28))}
 .logo small{display:block;font-size:10px;letter-spacing:.2em;color:var(--muted);font-weight:700}
 nav.links{display:flex;gap:30px;font-family:var(--head);font-weight:700;font-size:16px}
 nav.links a{opacity:.75}nav.links a:hover{opacity:1;color:var(--red)}
@@ -129,7 +129,7 @@ body[dir="ltr"]{font-family:Arial,sans-serif}body[dir="ltr"] .hero .wrap{directi
 .box .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
 footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 
-.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:#20c768;color:#fff;box-shadow:0 8px 26px rgba(0,0,0,.42);transition:transform .2s,box-shadow .2s}.wa-float:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(32,199,104,.3)}.wa-float svg{width:34px;height:34px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#20c768;color:#fff;box-shadow:0 0 10px rgba(32,199,104,.7),0 0 22px rgba(32,199,104,.38);transition:transform .2s,box-shadow .2s;animation:waGlow 2s ease-in-out infinite}.wa-float:hover{transform:translateY(-3px);box-shadow:0 0 14px rgba(32,199,104,.9),0 0 28px rgba(32,199,104,.55)}.wa-float svg{width:25px;height:25px}@keyframes waGlow{0%,100%{box-shadow:0 0 8px rgba(32,199,104,.55),0 0 16px rgba(32,199,104,.25)}50%{box-shadow:0 0 13px rgba(32,199,104,.9),0 0 25px rgba(32,199,104,.5)}}
 /* to top */
 .up{position:fixed;left:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#181213;border:0;cursor:pointer;display:grid;place-items:center;color:#fff}
 .up svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
@@ -157,10 +157,7 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}*,*::before,*::after{box-s
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="z" viewBox="0 0 120 100">
-<path fill="currentColor" d="M7 12H111L99 32L39 72H105L92 90H4L17 70L78 30H0Z"/>
-<path fill="currentColor" fill-rule="evenodd" d="M39 90L66 10H84L120 90H99L91 70H55L48 90ZM62 53H84L73 29Z"/>
-</symbol>
+  <symbol id="z" viewBox="0 0 120 100"><g fill="#d4112b"><rect x="2" y="34" width="7" height="32" rx="2"/><rect x="12" y="26" width="8" height="48" rx="2"/><rect x="23" y="19" width="8" height="62" rx="2"/><rect x="89" y="19" width="8" height="62" rx="2"/><rect x="100" y="26" width="8" height="48" rx="2"/><rect x="111" y="34" width="7" height="32" rx="2"/></g><path fill="#d4112b" d="M34 8H105L94 27H23Z"/><path fill="#fff" d="M82 27H104L49 73H27Z"/><path fill="#d4112b" d="M16 73H87L76 92H5Z"/></symbol>
   <symbol id="heroZ" viewBox="0 0 600 500"><path d="M105 45H575L525 145L225 355H495L445 455H25L75 355L375 145H55Z" fill="#d4112b"/></symbol>
   <symbol id="db" viewBox="0 0 64 24"><rect x="0" y="7" width="4" height="10" rx="1"/><rect x="5" y="3" width="6" height="18" rx="1.5"/><rect x="12" y="1" width="6" height="22" rx="1.5"/><rect x="18" y="10" width="28" height="4"/><rect x="46" y="1" width="6" height="22" rx="1.5"/><rect x="53" y="3" width="6" height="18" rx="1.5"/><rect x="60" y="7" width="4" height="10" rx="1"/></symbol>
 </svg>
