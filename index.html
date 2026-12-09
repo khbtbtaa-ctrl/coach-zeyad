@@ -32,7 +32,7 @@ header.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,ba
 header.top.on{background:rgba(8,5,6,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:20px}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:900;font-size:18px;line-height:1.1}
-.logo svg{width:58px;height:50px;color:#fff;flex:none;filter:drop-shadow(0 0 8px rgba(212,17,43,.28))}
+.logo .brand-mark{width:58px;height:58px;flex:none;filter:drop-shadow(0 0 9px rgba(212,17,43,.25))}
 .logo small{display:block;font-size:10px;letter-spacing:.2em;color:var(--muted);font-weight:700}
 nav.links{display:flex;gap:30px;font-family:var(--head);font-weight:700;font-size:16px}
 nav.links a{opacity:.75}nav.links a:hover{opacity:1;color:var(--red)}
@@ -63,7 +63,7 @@ body[dir="ltr"]{font-family:Arial,sans-serif}body[dir="ltr"] .hero .wrap{directi
 /* ضع صورة الكوتش بدون خلفية (PNG) هنا */
 .stage .slot{position:absolute;inset:6% 12% 0;border:2px dashed rgba(255,255,255,.35);border-radius:24px;background:rgba(0,0,0,.35);display:grid;place-items:center;text-align:center;color:#fff;font-family:var(--head);font-weight:700}
 .stage .slot small{display:block;font-family:var(--body);font-weight:400;color:var(--muted);font-size:14px}
-.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 24px 36px rgba(212,17,43,.22))}.stage .coach-photo{border-radius:34px 34px 34px 8px;overflow:hidden;clip-path:inset(0 round 34px 34px 34px 8px)}
+.stage img{position:absolute;inset:5% 0 0;width:100%;height:95%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 24px 36px rgba(212,17,43,.22))}.stage .coach-photo{border-radius:42px 42px 42px 10px;overflow:hidden;clip-path:inset(0 round 42px 42px 42px 10px);transform:translateY(18px)}
 .name{position:absolute;bottom:12%;inset-inline-start:-4%;font-family:var(--head);font-weight:900;font-size:28px;line-height:1.2}
 .name small{display:block;font-family:var(--body);font-weight:300;font-size:13px;color:var(--muted)}
 
@@ -91,7 +91,7 @@ body[dir="ltr"]{font-family:Arial,sans-serif}body[dir="ltr"] .hero .wrap{directi
 .car .ph{flex:0 0 min(78%,360px);aspect-ratio:3/4;scroll-snap-align:center}
 
 /* steps */
-.how{overflow:hidden;background:var(--card)}
+.how{overflow:hidden;background:linear-gradient(145deg,#130b0e 0%,#090607 75%)}
 .how .bg{position:absolute;inset:0}
 .how .bg .ph{position:absolute;inset:0;border-radius:0;border:0}
 .how .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,5,6,.88),rgba(8,5,6,.8))}
@@ -163,7 +163,7 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}*,*::before,*::after{box-s
 </svg>
 
 <header class="top" id="hd"><div class="wrap">
-  <a class="logo" href="#top"><svg class="i"><use href="#z"/></svg><span>كوتش زياد<small>ZIAD COACH</small></span></a>
+  <a class="logo" href="#top"><svg class="brand-mark" viewBox="0 0 200 200" role="img" aria-label="ZA"><path d="M22 20H178L145 64H93L42 143H112L86 180H18L30 150L106 64H22Z" fill="#e1162d"/><path d="M105 83L137 44L190 180H148L119 108L85 180H42L78 112Z" fill="#e1162d"/></svg><span>كوتش زياد<small>ZIAD COACH</small></span></a>
   <nav class="links" id="nv"><a href="#how">كيف نبدأ</a><a href="#packages">الباقات</a><a href="#contact">تواصل</a></nav>
   <div class="head-actions"><button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button><a class="btn" href="#contact">ابدأ الآن ←</a></div>
   <button class="burger" id="bg" aria-label="القائمة"><span></span></button>
@@ -189,7 +189,7 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}*,*::before,*::after{box-s
 <div class="bb"><svg class="i"><use href="#db"/></svg></div>
 
 <section class="how" id="how">
-  <div class="bg"><div class="ph"><small style="opacity:.5">مكان صورة خلفية من الجيم</small></div></div>
+  
   <div class="wrap">
     <div class="hd"><div class="kick">رحلتك تبدأ من هنا</div><h2>أربع خطوات لهدفك<span class="r">.</span></h2></div>
     <div class="st">
