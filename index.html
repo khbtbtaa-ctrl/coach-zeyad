@@ -1,305 +1,72 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كوتش زياد | تدريب أونلاين</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كوتش زياد | تدريب شخصي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#080506;--card:#130e0f;--card2:#1b1315;--red:#d4112b;--red2:#7a0a16;--ivory:#fff;--muted:#a79ea0;--line:rgba(255,255,255,.12);
- --head:'Cairo','Almarai',sans-serif;--body:'Almarai','Cairo',sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:hidden}
-body{background:var(--bg);color:var(--ivory);font-family:var(--body);font-size:17px;line-height:1.9;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-svg.i{fill:currentColor}
-.r{color:var(--red)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;border-radius:12px;font-family:var(--head);font-weight:700;font-size:17px;background:var(--red);color:#fff;border:1.5px solid var(--red);transition:background .2s,transform .2s;cursor:pointer}
-.btn:hover{background:#ec1c38;transform:translateY(-2px)}
-.btn.ghost{background:transparent;border-color:var(--line)}
-.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
-h2{font-family:var(--head);font-weight:900;font-size:clamp(38px,6vw,68px);line-height:1.25}
-.kick{color:var(--red);font-weight:700;font-size:18px;margin-bottom:6px}
-.sub{color:var(--muted);margin-top:6px}
-section{padding:110px 0;position:relative}
-
-/* header */
-header.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdrop-filter .3s}
-header.top.on{background:rgba(8,5,6,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:20px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:900;font-size:18px;line-height:1.1}
-.logo svg{width:58px;height:50px;color:#fff;flex:none;filter:drop-shadow(0 0 8px rgba(212,17,43,.28))}
-.logo small{display:block;font-size:10px;letter-spacing:.2em;color:var(--muted);font-weight:700}
-nav.links{display:flex;gap:30px;font-family:var(--head);font-weight:700;font-size:16px}
-nav.links a{opacity:.75}nav.links a:hover{opacity:1;color:var(--red)}
-.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
-.burger span,.burger span::before,.burger span::after{display:block;width:30px;height:3px;background:#fff;border-radius:2px;position:relative;margin:auto}
-.burger span::before,.burger span::after{content:"";position:absolute;inset-inline-start:0}
-.burger span::before{top:-9px}.burger span::after{top:9px}
-
-.head-actions{display:flex;align-items:center;align-self:center;gap:12px;flex:none}.head-actions .btn{align-self:center;display:inline-flex;align-items:center;justify-content:center;min-height:42px;height:42px;padding:0 20px;line-height:1.2;white-space:nowrap;transform:none}.head-actions .btn:hover{transform:translateY(-1px)}.lang-toggle{border:1px solid var(--line);background:transparent;color:#fff;border-radius:10px;padding:9px 14px;font:700 14px var(--head);cursor:pointer}.lang-toggle:hover{border-color:var(--red);color:#ff6b7e}
-body[dir="ltr"]{font-family:Arial,sans-serif}body[dir="ltr"] .hero .wrap{direction:ltr}body[dir="ltr"] .mini{direction:ltr}body[dir="ltr"] .step{text-align:left}body[dir="ltr"] .step:not(:last-child)::after{inset-inline-start:58px;inset-inline-end:-30px}body[dir="ltr"] #orderForm{text-align:left!important}body[dir="ltr"] #orderForm input,body[dir="ltr"] #orderForm select{text-align:left!important;direction:ltr!important}body[dir="ltr"] .box .cta{direction:ltr}
-@media(max-width:860px){.head-actions{gap:8px}.lang-toggle{padding:8px 11px}.head-actions .btn{height:40px;min-height:40px;padding:0 13px!important;font-size:14px}}
-/* hero */
-.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 70px;
- background:radial-gradient(70% 60% at 30% 40%,rgba(212,17,43,.28),transparent 70%),radial-gradient(50% 40% at 90% 100%,rgba(122,10,22,.5),transparent 70%),var(--bg)}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;width:100%}
-.pill{display:inline-flex;align-items:center;gap:12px;padding:8px 22px;border:1.5px solid rgba(212,17,43,.55);background:rgba(212,17,43,.1);border-radius:12px;font-family:var(--head);font-weight:700;color:#ff6b7e;margin-bottom:22px}
-.pill svg{width:34px;height:13px;color:var(--red)}
-.hero h1{font-family:var(--head);font-weight:900;font-size:clamp(52px,8vw,104px);line-height:1.2}
-.hero p{max-width:26em;color:var(--muted);font-size:19px;margin:20px 0 32px}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.mini{display:flex;gap:0;margin-top:44px}
-.mini div{padding:0 26px;border-inline-start:1px solid var(--line)}
-.mini div:first-child{padding-inline-start:0;border:0}
-.mini strong{display:block;font-family:var(--head);font-weight:900;font-size:36px;line-height:1.3}
-.mini small{color:var(--muted);font-size:14px}
-.stage{position:relative;display:grid;place-items:center;max-width:520px;width:100%;margin-inline:auto;min-height:420px}
-.stage .hero-logo{display:block;width:min(100%,470px);height:auto;object-fit:contain}
-.coach-photo-section{padding:42px 0 90px;background:var(--bg)}
-.coach-photo-section .wrap{display:flex;justify-content:center}
-.coach-photo-section img{display:block;width:min(100%,560px);height:auto;object-fit:contain}
-@media(max-width:860px){.stage{min-height:300px}.stage .hero-logo{width:min(86%,360px)}}
-
-/* video */
-.vid{display:flex;align-items:center;gap:18px;max-width:560px;margin:0 auto;padding:18px 22px;border:1.5px solid var(--line);border-radius:20px;background:var(--card);font-family:var(--head);font-weight:700}
-.vid .pl{width:62px;height:62px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex:none}
-.vid .pl::before{content:"";border:10px solid transparent;border-inline-start:17px solid #fff;border-inline-end:0;margin-inline-start:-4px}
-.vid small{color:var(--muted);font-weight:400;font-family:var(--body)}
-
-/* barbell divider */
-.bb{display:flex;align-items:center;color:var(--red);margin:0 auto;max-width:1180px;padding:0 24px}
-.bb::before,.bb::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(212,17,43,.8))}
-.bb::after{background:linear-gradient(270deg,transparent,rgba(212,17,43,.8))}
-.bb svg{width:100px;height:38px;margin:0 16px}
-
-/* carousel */
-.bgz{position:absolute;inset:0;opacity:.05;pointer-events:none;overflow:hidden;color:#fff}
-.bgz svg{position:absolute;width:300px;height:300px}
-.car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px 24px 18px;scrollbar-width:none}
-.car::-webkit-scrollbar{display:none}
-.ph{position:relative;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,var(--card2),var(--card));border:1.5px solid var(--line);display:grid;place-items:center;text-align:center;color:var(--muted);font-family:var(--head);font-weight:700}
-.ph::before{content:"";position:absolute;top:0;inset-inline:0;height:3px;background:linear-gradient(90deg,var(--red) 30%,transparent 30%)}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ph svg{width:70px;height:26px;color:var(--red);display:block;margin:0 auto 8px}
-.car .ph{flex:0 0 min(78%,360px);aspect-ratio:3/4;scroll-snap-align:center}
-
-/* steps */
-.how{overflow:hidden;background:linear-gradient(145deg,#130b0e 0%,#090607 75%)}
-.how .bg{position:absolute;inset:0}
-.how .bg .ph{position:absolute;inset:0;border-radius:0;border:0}
-.how .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,5,6,.88),rgba(8,5,6,.8))}
-.how .wrap{position:relative;z-index:1}
-.how .hd{text-align:center;margin-bottom:64px}
-.st{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
-.step{position:relative}
-.step b{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--red);font-family:var(--head);font-size:22px;margin-bottom:18px;position:relative;z-index:1}
-.step:not(:last-child)::after{content:"";position:absolute;top:28px;inset-inline-start:58px;inset-inline-end:-30px;height:2px;background:var(--red)}
-.step h3{font-family:var(--head);font-size:26px;font-weight:700}
-.step p{color:#cbc3c4;font-size:16px}
-
-/* packages */
-.pkh{text-align:center;margin-bottom:56px}
-.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
-.card{display:flex;flex-direction:column;padding:38px 30px;border-radius:28px;background:var(--card);border:1.5px solid var(--line);transition:border-color .25s,background .25s,box-shadow .25s,transform .25s}
-.card.feat{background:var(--card);border-color:var(--line);position:relative;box-shadow:none}
-.card.feat::before{content:"الأكثر طلبًا";position:absolute;top:-15px;inset-inline-start:30px;background:var(--red);padding:2px 18px;border-radius:8px;font-family:var(--head);font-weight:700;font-size:14px}
-.card h3{font-family:var(--head);font-size:28px;font-weight:900}
-.price{font-family:var(--head);font-weight:900;font-size:58px;line-height:1.3;margin:6px 0 2px}
-.price-n{color:var(--muted);font-size:15px;margin-bottom:22px}
-.card ul{list-style:none;flex:1;margin-bottom:28px}
-.card li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line);color:#d6cfd0;font-size:16px}
-.card li::before{content:"";width:22px;height:8px;flex:none;background:var(--red);clip-path:polygon(0 30%,18% 30%,18% 0,32% 0,32% 100%,18% 100%,18% 70%,0 70%,0 30%,68% 30%,68% 0,82% 0,82% 100%,68% 100%,68% 70%,32% 70%,32% 30%,68% 30%)}
-.card .btn{justify-content:center}.card.selected{border-color:var(--red);background:linear-gradient(155deg,rgba(212,17,43,.24),var(--card) 72%);box-shadow:0 0 0 1px rgba(212,17,43,.28),0 18px 55px rgba(212,17,43,.28),inset 0 0 32px rgba(212,17,43,.08);transform:translateY(-5px)}.card.feat.selected{background:linear-gradient(155deg,rgba(212,17,43,.24),var(--card) 72%);border-color:var(--red);box-shadow:0 0 0 1px rgba(212,17,43,.28),0 18px 55px rgba(212,17,43,.28),inset 0 0 32px rgba(212,17,43,.08)}
-
-/* final */
-.fin{padding:0 0 100px}
-.box{position:relative;overflow:hidden;border-radius:36px;padding:90px 30px;text-align:center;background:radial-gradient(80% 120% at 50% 120%,var(--red) 0%,var(--red2) 45%,#1a0509 100%);border:1px solid rgba(255,255,255,.1)}
-.box .zz{position:absolute;inset-inline-end:-60px;top:-60px;width:360px;height:360px;color:#fff;opacity:.07}
-.box h2{position:relative}
-.box p{position:relative;max-width:30em;margin:14px auto 32px;font-size:19px;color:#f3dcdf}
-.box .cta{position:relative;justify-content:center}
-.box .btn{background:#fff;color:#1a0509;border-color:#fff}
-.box .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
-footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#20c768;color:#fff;box-shadow:0 0 10px rgba(32,199,104,.7),0 0 22px rgba(32,199,104,.38);transition:transform .2s,box-shadow .2s;animation:waGlow 2s ease-in-out infinite}.wa-float:hover{transform:translateY(-3px);box-shadow:0 0 14px rgba(32,199,104,.9),0 0 28px rgba(32,199,104,.55)}.wa-float svg{width:25px;height:25px}@keyframes waGlow{0%,100%{box-shadow:0 0 8px rgba(32,199,104,.55),0 0 16px rgba(32,199,104,.25)}50%{box-shadow:0 0 13px rgba(32,199,104,.9),0 0 25px rgba(32,199,104,.5)}}
-/* to top */
-.up{position:fixed;left:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#181213;border:0;cursor:pointer;display:grid;place-items:center;color:#fff}
-.up svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
-.up circle{fill:none;stroke-width:3}
-
-@media(max-width:860px){
- section{padding:80px 0}
- nav.links{display:none;position:absolute;top:84px;inset-inline:0;flex-direction:column;gap:0;background:rgba(8,5,6,.97);border-bottom:1px solid var(--line)}
- nav.links.open{display:flex}
- nav.links a{padding:16px 24px;border-top:1px solid var(--line)}
- .burger{display:block}
- header .btn{padding:10px 18px;font-size:15px}
- .hero{padding-top:100px}
- .hero .wrap{grid-template-columns:1fr}
- .stage{order:-1;max-width:360px}
- .st{grid-template-columns:1fr;gap:0}
- .step{padding-inline-start:78px;padding-bottom:36px}
- .step b{position:absolute;inset-inline-start:0;top:0}
- .step:not(:last-child)::after{top:62px;bottom:4px;height:auto;width:2px;inset-inline-start:28px;inset-inline-end:auto}
- .pk{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 24px;margin:0 -24px;scrollbar-width:none}
- .pk .card{flex:0 0 84%;scroll-snap-align:center}
- .box{padding:70px 22px;border-radius:28px}
-}
-html,body{width:100%;max-width:100%;overflow-x:hidden}*,*::before,*::after{box-sizing:border-box}.wrap{max-width:100%;min-width:0}.hero,.hero .wrap,.hero .wrap>*{min-width:0;max-width:100%}@media(max-width:860px){.hero .wrap{width:100%;grid-template-columns:minmax(0,1fr);padding-inline:18px}.stage{width:100%;max-width:420px;margin-inline:auto}}.mini{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;width:100%;max-width:100%;gap:0;overflow:visible;direction:rtl}.mini>div{min-width:0;width:100%;text-align:center;padding-inline:8px}.mini strong,.mini small{display:block;white-space:normal;overflow-wrap:anywhere}.mini>div+div{border-inline-start:1px solid rgba(255,255,255,.18)}@media(max-width:420px){.mini strong{font-size:clamp(22px,6vw,36px)}.mini small{font-size:clamp(13px,3.8vw,18px)}.mini>div{padding-inline:4px}}</style>
+:root{--bg:#090708;--panel:#151012;--red:#d4112b;--red2:#8c0c20;--white:#fff;--muted:#b8afb1;--line:#302326}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Cairo,Arial,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{height:82px;position:sticky;top:0;z-index:20;background:rgba(9,7,8,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+.head{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;line-height:1.2}.brand small{display:block;color:#a69b9e;font-size:10px;letter-spacing:3px}
+.brand-mark{width:55px;height:48px;flex:none}
+nav{display:flex;gap:28px;color:#d4ccce;font-size:14px}nav a:hover{color:#fff}
+.actions{display:flex;align-items:center;gap:10px}.lang{background:transparent;border:1px solid var(--line);color:#fff;padding:8px 13px;border-radius:10px;font:700 13px Cairo;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;border-radius:12px;background:var(--red);border:1px solid var(--red);font-weight:800;color:#fff;transition:.2s;cursor:pointer}.btn:hover{background:#ef1938;transform:translateY(-2px)}.btn.outline{background:transparent;border-color:#554148}
+.hero{padding:74px 0 42px;text-align:center;background:radial-gradient(ellipse at 50% 20%,rgba(212,17,43,.18),transparent 58%),linear-gradient(180deg,#10090c,#090708)}
+.hero-logo{width:min(350px,76vw);height:auto;display:block;margin:0 auto 28px;filter:drop-shadow(0 14px 30px rgba(212,17,43,.14))}
+.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.25;margin:0;font-weight:900}.hero h1 span{color:var(--red)}
+.hero p{max-width:650px;margin:15px auto 26px;color:var(--muted);font-size:17px}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.coach-shot{padding:22px 0 84px;background:linear-gradient(180deg,#090708,#10090c)}
+.photo-frame{width:min(530px,100%);margin:auto;position:relative;padding:9px;border:1px solid rgba(212,17,43,.42);border-radius:34px 12px 34px 12px;background:linear-gradient(135deg,rgba(212,17,43,.17),rgba(255,255,255,.025));box-shadow:0 24px 70px rgba(0,0,0,.38);transform:rotate(-1deg)}
+.photo-frame img{display:block;width:100%;height:auto;border-radius:26px 8px 26px 8px;transform:rotate(1deg)}
+.section{padding:82px 0}.section-head{text-align:center;margin-bottom:36px}.eyebrow{color:#ff5a72;font-weight:800;font-size:14px}.section h2{font-size:clamp(30px,5vw,48px);margin:4px 0 0;font-weight:900}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}.feature b{font-size:19px}.feature p{margin:5px 0 0;color:var(--muted);font-size:14px}
+.packages{background:linear-gradient(180deg,#0c0809,#12090d)}.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.plan{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column}.plan.popular{border-color:var(--red);box-shadow:0 15px 45px rgba(212,17,43,.12)}.plan h3{font-size:22px;margin:0}.price{font-size:48px;font-weight:900;line-height:1.35}.price small{font-size:14px;color:var(--muted);font-weight:600}.plan ul{padding:0 20px 0 0;color:#ddd;flex:1}.plan li{padding:5px 0}.plan .btn{width:100%;margin-top:12px}
+.contact{padding:80px 0}.contact-card{background:radial-gradient(ellipse at 50% 100%,rgba(212,17,43,.25),transparent 65%),#151012;border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,52px);max-width:760px;margin:auto}.contact-card h2{text-align:center;margin:0;font-size:40px}.contact-card>p{text-align:center;color:var(--muted);margin:4px 0 25px}
+form{display:grid;gap:12px}label{font-weight:700;font-size:14px}input,select{display:block;width:100%;margin-top:5px;padding:13px 14px;border-radius:10px;border:1px solid #49353b;background:#0c090a;color:white;font:16px Cairo}input:focus,select:focus{outline:1px solid var(--red)}form button{width:100%;font:800 16px Cairo}#formStatus{text-align:center;color:#fff;font-size:14px;margin:0}
+footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:#8f8588;font-size:13px}
+.wa{position:fixed;bottom:18px;right:18px;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#20c768;box-shadow:0 0 22px #20c76866;z-index:30}.wa svg{width:27px;height:27px;fill:white}
+@media(max-width:760px){header{height:72px}.wrap{width:calc(100% - 30px)}nav{display:none}.brand{font-size:16px}.brand-mark{width:48px;height:42px}.hero{padding-top:50px}.hero-logo{width:min(290px,72vw);margin-bottom:22px}.hero p{font-size:15px}.coach-shot{padding:12px 0 60px}.photo-frame{width:min(440px,94%);padding:7px;border-radius:28px 10px 28px 10px}.photo-frame img{border-radius:21px 7px 21px 7px}.section{padding:62px 0}.features{grid-template-columns:1fr}.plans{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 20px}.plan{flex:0 0 86%;scroll-snap-align:center}.contact-card h2{font-size:32px}.actions .btn{padding:9px 13px;font-size:13px}.lang{padding:7px 10px}}
+</style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="z" viewBox="0 0 120 100"><g fill="#d4112b"><rect x="2" y="34" width="7" height="32" rx="2"/><rect x="12" y="26" width="8" height="48" rx="2"/><rect x="23" y="19" width="8" height="62" rx="2"/><rect x="89" y="19" width="8" height="62" rx="2"/><rect x="100" y="26" width="8" height="48" rx="2"/><rect x="111" y="34" width="7" height="32" rx="2"/></g><path fill="#d4112b" d="M34 8H105L94 27H23Z"/><path fill="#fff" d="M82 27H104L49 73H27Z"/><path fill="#d4112b" d="M16 73H87L76 92H5Z"/></symbol>
-  <symbol id="heroZ" viewBox="0 0 600 500"><path d="M105 45H575L525 145L225 355H495L445 455H25L75 355L375 145H55Z" fill="#d4112b"/></symbol>
-  <symbol id="db" viewBox="0 0 64 24"><rect x="0" y="7" width="4" height="10" rx="1"/><rect x="5" y="3" width="6" height="18" rx="1.5"/><rect x="12" y="1" width="6" height="22" rx="1.5"/><rect x="18" y="10" width="28" height="4"/><rect x="46" y="1" width="6" height="22" rx="1.5"/><rect x="53" y="3" width="6" height="18" rx="1.5"/><rect x="60" y="7" width="4" height="10" rx="1"/></symbol>
-</svg>
-
-<header class="top" id="hd"><div class="wrap">
-  <a class="logo" href="#top"><svg class="i"><use href="#z"/></svg><span>كوتش زياد<small>ZIAD COACH</small></span></a>
-  <nav class="links" id="nv"><a href="#how">كيف نبدأ</a><a href="#packages">الباقات</a><a href="#contact">تواصل</a></nav>
-  <div class="head-actions"><button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button><a class="btn" href="#contact">ابدأ الآن ←</a></div>
-  <button class="burger" id="bg" aria-label="القائمة"><span></span></button>
+<header><div class="wrap head">
+<a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 120 100" aria-hidden="true"><g fill="#d4112b"><rect x="2" y="34" width="7" height="32" rx="2"/><rect x="12" y="26" width="8" height="48" rx="2"/><rect x="23" y="19" width="8" height="62" rx="2"/><rect x="89" y="19" width="8" height="62" rx="2"/><rect x="100" y="26" width="8" height="48" rx="2"/><rect x="111" y="34" width="7" height="32" rx="2"/></g><path fill="#d4112b" d="M34 8H105L94 27H23Z"/><path fill="#fff" d="M82 27H104L49 73H27Z"/><path fill="#d4112b" d="M16 73H87L76 92H5Z"/></svg><span>كوتش زياد<small>ZIAD COACH</small></span></a>
+<nav><a href="#about">عن التدريب</a><a href="#packages">الباقات</a><a href="#contact">تواصل</a></nav>
+<div class="actions"><button class="lang" id="lang">EN</button><a class="btn" href="#contact">ابدأ الآن</a></div>
 </div></header>
-
 <main id="top">
-<div class="hero"><div class="wrap">
-  <div>
-    <div class="pill"><svg class="i"><use href="#db"/></svg>تدريب شخصي 1:1</div>
-    <h1>جسمك هدفك<br><span class="r">خطتك</span></h1>
-    <p>خطة تمرين وتغذية على مقاسك، ومتابعة معك كل أسبوع من أي مكان.</p>
-    <div class="cta"><a class="btn" href="#packages">شوف الباقات</a><a class="btn ghost" href="#contact">كلمني على واتساب</a></div>
-    <div class="mini"><div><strong>خطة</strong><small>على مقاسك</small></div><div><strong>متابعة</strong><small>مستمرة</small></div><div><strong>هدفك</strong><small>أولويتنا</small></div></div>
-  </div>
-  <div class="stage">
-    <img class="hero-logo" src="za-logo.png" alt="شعار Z+A" loading="eager">
-  
-  </div>
-</div></div>
-
-<section class="coach-photo-section" aria-label="صورة الكوتش"><div class="wrap"><img src="coach-zeyad-full.webp" alt="كوتش زياد"></div></section>
-
-<div class="bb"><svg class="i"><use href="#db"/></svg></div>
-
-<section class="how" id="how">
-  
-  <div class="wrap">
-    <div class="hd"><div class="kick">رحلتك تبدأ من هنا</div><h2>أربع خطوات لهدفك<span class="r">.</span></h2></div>
-    <div class="st">
-      <div class="step"><b>1</b><h3>شارك هدفك</h3><p>احكي لي عن جسمك وروتينك وأكلك وإيه اللي عايز توصله.</p></div>
-      <div class="step"><b>2</b><h3>استلم خطتك</h3><p>تمرين وتغذية مصممين عليك، وتوصلك على التطبيق أو واتساب.</p></div>
-      <div class="step"><b>3</b><h3>تابع معي</h3><p>تبعتلي تقدمك كل أسبوع وأعدّل الخطة على حسب نتيجتك.</p></div>
-      <div class="step"><b>4</b><h3>شوف النتيجة</h3><p>تقيس وتصور وتشوف الفرق بنفسك.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="packages"><div class="wrap">
-  <div class="pkh"><div class="kick">اختار بدايتك</div><h2>الباقات<span class="r">.</span></h2></div>
-  <div class="pk">
-    <article class="card"><h3>الباقة الشهرية</h3><div class="price">400</div><div class="price-n">جنيه / شهر</div><ul><li>نظام غذائي مخصص</li><li>برنامج تمرين بالفيديوهات</li><li>متابعة مرة واحدة أسبوعيًا</li></ul><a class="btn ghost choose-plan" data-plan="الباقة الشهرية - 400 جنيه" href="#contact">اشترك</a></article>
-    <article class="card feat"><h3>باقة 3 شهور</h3><div class="price">1100</div><div class="price-n">جنيه / 3 شهور</div><ul><li>نظام غذائي مخصص</li><li>برنامج تمرين بالفيديوهات</li><li>متابعة 3 أيام في الأسبوع</li></ul><a class="btn choose-plan" data-plan="باقة 3 شهور - 1100 جنيه" href="#contact">اشترك</a></article>
-    <article class="card"><h3>باقة 6 شهور</h3><div class="price">2000</div><div class="price-n">جنيه / 6 شهور</div><ul><li>نظام غذائي مخصص</li><li>برنامج تمرين بالفيديوهات</li><li>متابعة 4 أيام في الأسبوع</li></ul><a class="btn ghost choose-plan" data-plan="باقة 6 شهور - 2000 جنيه" href="#contact">اشترك</a></article>
-  </div>
+<section class="hero">
+<div class="wrap">
+<!-- الشعار الرئيسي يظهر أولاً في الواجهة -->
+<svg class="hero-logo" viewBox="0 0 805 812" role="img" aria-label="شعار Z+A"><path fill="#e21b24" d="M42 1H594L1 706H581L546 812H0L43 707 596 80H122L42 153Z"/><path fill="#e21b24" d="M493 207 805 812H620L473 504 353 603H241Z"/></svg>
+<h1>جسمك هدفك، <span>وخطتك علينا</span></h1>
+<p>تدريب شخصي 1:1، وخطة تمرين وتغذية مناسبة لهدفك، مع متابعة مستمرة خطوة بخطوة.</p>
+<div class="hero-actions"><a class="btn" href="#packages">استعرض الباقات</a><a class="btn outline" href="https://wa.me/201007634094">تواصل على واتساب</a></div>
 </div></section>
-
-<section class="fin" id="contact"><div class="wrap"><div class="box">
-  <svg class="i zz" style="position:absolute" aria-hidden="true"><use href="#z"/></svg>
-  <h2>جاهز تبدأ؟</h2>
-  <p>سيب بياناتك وهنرجع نتواصل معاك لتأكيد الاشتراك والتفاصيل.</p>
-  <div class="cta">
-    <a class="btn" href="https://wa.me/201007634094">واتساب</a>
-    <a class="btn ghost" href="mailto:mo343278@gmail.com">البريد الإلكتروني</a>
-  </div>
-  <form id="orderForm" style="position:relative;max-width:650px;margin:34px auto 0;text-align:right;display:grid;gap:12px">
-    <input type="hidden" name="access_key" value="4e04717a-44b4-47cf-8ed5-1aced5560761">
-    <input type="hidden" name="subject" value="طلب اشتراك جديد - كوتش زياد">
-    <input type="hidden" name="from_name" value="Coach Zeyad Website">
-    <label>الاسم<input required name="name" type="text" placeholder="اكتب اسمك" style="display:block;width:100%;margin-top:6px;padding:13px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#160b0e;color:#fff;font:inherit"></label>
-    <label>رقم الواتساب<input required name="phone" type="tel" placeholder="01xxxxxxxxx" style="display:block;width:100%;margin-top:6px;padding:13px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#160b0e;color:#fff;font:inherit;direction:ltr;text-align:right"></label>
-    <label>البريد الإلكتروني (اختياري)<input name="email" type="email" placeholder="name@example.com" style="display:block;width:100%;margin-top:6px;padding:13px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#160b0e;color:#fff;font:inherit"></label>
-    <label>الباقة المطلوبة<select required name="package" id="packageSelect" style="display:block;width:100%;margin-top:6px;padding:13px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#160b0e;color:#fff;font:inherit"><option value="">اختر الباقة</option><option>الباقة الشهرية - 400 جنيه</option><option>باقة 3 شهور - 1100 جنيه</option><option>باقة 6 شهور - 2000 جنيه</option></select></label>
-    <button class="btn" id="sendOrder" type="submit" style="justify-content:center">إرسال طلب الاشتراك</button>
-    <p id="formStatus" role="status" style="margin:0;font-size:14px;color:#fff"></p>
-  </form>
+<section class="coach-shot" aria-label="صورة كوتش زياد"><div class="wrap"><div class="photo-frame"><img src="coach-photo.jpg" alt="كوتش زياد" loading="eager"></div></div></section>
+<section class="section" id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">تدريب على هدفك</div><h2>مش مجرد جدول تمرين</h2></div><div class="features"><article class="feature"><b>خطة مخصصة</b><p>تمرين وتغذية حسب هدفك ومستواك وروتين يومك.</p></article><article class="feature"><b>متابعة مستمرة</b><p>متابعة لتقدمك وتعديل الخطة حسب استجابتك.</p></article><article class="feature"><b>دعم مباشر</b><p>تواصل مع الكوتش للإجابة عن استفساراتك.</p></article></div></div></section>
+<section class="section packages" id="packages"><div class="wrap"><div class="section-head"><div class="eyebrow">اختار بدايتك</div><h2>باقات الاشتراك</h2></div><div class="plans">
+<article class="plan"><h3>الباقة الشهرية</h3><div class="price">400 <small>جنيه / شهر</small></div><ul><li>نظام غذائي مخصص</li><li>برنامج تمرين بالفيديوهات</li><li>متابعة مرة أسبوعيًا</li></ul><button class="btn outline choose" data-plan="الباقة الشهرية - 400 جنيه">اختار الباقة</button></article>
+<article class="plan popular"><h3>باقة 3 شهور</h3><div class="price">1100 <small>جنيه / 3 شهور</small></div><ul><li>نظام غذائي مخصص</li><li>برنامج تمرين بالفيديوهات</li><li>متابعة 3 أيام في الأسبوع</li></ul><button class="btn choose" data-plan="باقة 3 شهور - 1100 جنيه">اختار الباقة</button></article>
+<article class="plan"><h3>باقة 6 شهور</h3><div class="price">2000 <small>جنيه / 6 شهور</small></div><ul><li>نظام غذائي مخصص</li><li>برنامج تمرين بالفيديوهات</li><li>متابعة 4 أيام في الأسبوع</li></ul><button class="btn outline choose" data-plan="باقة 6 شهور - 2000 جنيه">اختار الباقة</button></article>
 </div></div></section>
-</main>
+<section class="contact" id="contact"><div class="wrap"><div class="contact-card"><h2>جاهز تبدأ؟</h2><p>املأ بياناتك، وهنرجع نتواصل معاك لتأكيد الاشتراك والتفاصيل.</p>
+<form id="orderForm"><input type="hidden" name="access_key" value="4e04717a-44b4-47cf-8ed5-1aced5560761"><input type="hidden" name="subject" value="طلب اشتراك جديد - كوتش زياد"><input type="hidden" name="from_name" value="Coach Zeyad Website">
+<label>الاسم<input required name="name" placeholder="اكتب اسمك"></label>
+<label>رقم الواتساب<input required name="phone" type="tel" placeholder="01xxxxxxxxx" dir="ltr"></label>
+<label>البريد الإلكتروني (اختياري)<input name="email" type="email" placeholder="name@example.com"></label>
+<label>الباقة المطلوبة<select required name="package" id="packageSelect"><option value="">اختر الباقة</option><option>الباقة الشهرية - 400 جنيه</option><option>باقة 3 شهور - 1100 جنيه</option><option>باقة 6 شهور - 2000 جنيه</option></select></label>
+<button class="btn" id="sendOrder" type="submit">إرسال طلب الاشتراك</button><p id="formStatus" role="status"></p></form>
+</div></div></section></main>
 <footer>© كوتش زياد. جميع الحقوق محفوظة.</footer>
-
-<a class="wa-float" href="https://wa.me/201007634094" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.86 3 3.02 8.78 3.02 15.9c0 2.27.6 4.49 1.74 6.45L3 29l6.86-1.78a13.2 13.2 0 0 0 6.18 1.55h.01c7.18 0 13.02-5.79 13.02-12.9 0-3.45-1.36-6.69-3.82-9.13A13.02 13.02 0 0 0 16.04 3Zm0 23.58h-.01a10.9 10.9 0 0 1-5.55-1.51l-.4-.24-4.07 1.06 1.09-3.94-.26-.41a10.7 10.7 0 0 1-1.67-5.64c0-5.94 4.88-10.78 10.88-10.78 2.9 0 5.63 1.12 7.68 3.16a10.67 10.67 0 0 1 3.19 7.62c0 5.94-4.88 10.78-10.88 10.78Zm5.97-8.07c-.33-.16-1.93-.94-2.23-1.05-.3-.11-.52-.16-.74.16-.22.32-.85 1.05-1.04 1.27-.19.21-.38.24-.71.08-.33-.16-1.39-.51-2.65-1.63-.98-.86-1.64-1.92-1.83-2.24-.19-.32-.02-.49.14-.65.15-.14.33-.38.49-.57.16-.19.22-.32.33-.54.11-.21.05-.4-.03-.56-.08-.16-.74-1.76-1.02-2.41-.27-.63-.54-.54-.74-.55h-.63c-.22 0-.57.08-.87.4-.3.32-1.14 1.1-1.14 2.68s1.17 3.11 1.33 3.33c.16.21 2.3 3.48 5.57 4.88.78.33 1.38.53 1.85.68.78.24 1.49.21 2.05.13.63-.09 1.93-.78 2.2-1.54.27-.75.27-1.4.19-1.54-.08-.13-.3-.21-.63-.37Z"/></svg></a>
-<button class="up" id="up" aria-label="للأعلى"><svg class="ring" viewBox="0 0 56 56"><circle cx="28" cy="28" r="25" stroke="rgba(255,255,255,.12)"/><circle id="rg" cx="28" cy="28" r="25" stroke="#d4112b" stroke-dasharray="157" stroke-dashoffset="157"/></svg>
-<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
-
+<a class="wa" href="https://wa.me/201007634094" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 15.9c0 2.3.6 4.5 1.7 6.5L3 29l6.9-1.8a13 13 0 0 0 6.1 1.5c7.2 0 13-5.8 13-12.9A12.9 12.9 0 0 0 16 3Zm0 23.6h-.1a10.8 10.8 0 0 1-5.5-1.5l-.4-.2-4.1 1.1 1.1-4-.2-.4a10.7 10.7 0 0 1-1.7-5.7c0-5.9 4.9-10.8 10.9-10.8 2.9 0 5.6 1.2 7.7 3.2a10.7 10.7 0 0 1 3.2 7.6c0 6-4.9 10.8-10.9 10.8Z"/></svg></a>
 <script>
-const translations={
-"كوتش زياد":"Coach Zeyad","كيف نبدأ":"How It Works","الباقات":"Packages","تواصل":"Contact","ابدأ الآن ←":"Start Now ←",
-"تدريب شخصي 1:1":"1:1 Personal Coaching","جسمك هدفك":"Your Body, Your Goal","خطتك":"Your Plan",
-"خطة تمرين وتغذية على مقاسك، ومتابعة معك كل أسبوع من أي مكان.":"A training and nutrition plan tailored to your goals, with weekly follow-up wherever you are.",
-"شوف الباقات":"View Packages","كلمني على واتساب":"Chat on WhatsApp","خطة":"Plan","على مقاسك":"Made for You","متابعة":"Follow-up","مستمرة":"Consistent","هدفك":"Your Goal","أولويتنا":"Our Priority",
-"رحلتك تبدأ من هنا":"Your Journey Starts Here","أربع خطوات لهدفك":"Four Steps to Your Goal","شارك هدفك":"Share Your Goal","احكي لي عن جسمك وروتينك وأكلك وإيه اللي عايز توصله.":"Tell me about your body, routine, diet, and what you want to achieve.",
-"استلم خطتك":"Get Your Plan","تمرين وتغذية مصممين عليك، وتوصلك على التطبيق أو واتساب.":"A workout and nutrition plan designed for you, delivered through the app or WhatsApp.",
-"تابع معي":"Stay in Touch","تبعتلي تقدمك كل أسبوع وأعدّل الخطة على حسب نتيجتك.":"Send your progress every week, and I’ll adjust your plan based on your results.",
-"شوف النتيجة":"See Your Results","تقيس وتصور وتشوف الفرق بنفسك.":"Track, take photos, and see the difference for yourself.",
-"اختار بدايتك":"Choose Your Starting Point","الباقة الشهرية":"Monthly Plan","جنيه / شهر":"EGP / month","خطة تمرين مناسبة لهدفك":"Training plan tailored to your goal","نظام غذائي مخصص":"Customized diet plan","برنامج تمرين بالفيديوهات":"Workout program with videos","متابعة مرة واحدة أسبوعيًا":"Follow-up once a week","متابعة 3 أيام في الأسبوع":"Follow-up 3 days a week","متابعة 4 أيام في الأسبوع":"Follow-up 4 days a week","متابعة وتوجيه":"Follow-up and guidance","متابعة أسبوعية وتوجيه":"Weekly follow-up and guidance","الرد على استفساراتك خلال الاشتراك":"Support with your questions throughout the subscription",
-"باقة 3 شهور":"3-Month Plan","جنيه / 3 شهور":"EGP / 3 months","متابعة أسبوعية":"Weekly follow-up","متابعة أسبوعية منتظمة":"Regular weekly follow-up","تعديل الخطة حسب تقدمك":"Plan adjustments based on your progress","تعديل التمرين والتغذية حسب تقدمك":"Workout and nutrition adjustments based on your progress","متابعة الالتزام وتقييم تطورك":"Consistency check-ins and progress reviews",
-"باقة 6 شهور":"6-Month Plan","جنيه / 6 شهور":"EGP / 6 months","متابعة مستمرة":"Ongoing follow-up","خطة تمرين ونظام تغذية مخصصان لهدفك":"Workout and nutrition plans tailored to your goal","متابعة أسبوعية طوال فترة الاشتراك":"Weekly follow-up throughout your subscription","تقييم دوري لمستوى تقدمك":"Regular progress assessments","تحديث الخطة حسب استجابتك ونتائجك":"Plan updates based on your response and results","توجيه مستمر للحفاظ على التزامك":"Ongoing guidance to help you stay consistent","الأكثر طلبًا":"Most Popular","اشترك":"Subscribe",
-"جاهز تبدأ؟":"Ready to Start?","سيب بياناتك وهنرجع نتواصل معاك لتأكيد الاشتراك والتفاصيل.":"Leave your details and we’ll contact you to confirm your subscription.",
-"واتساب":"WhatsApp","البريد الإلكتروني":"Email","الاسم":"Name","رقم الواتساب":"WhatsApp Number","البريد الإلكتروني (اختياري)":"Email (Optional)","الباقة المطلوبة":"Selected Plan",
-"إرسال طلب الاشتراك":"Send Subscription Request","© كوتش زياد. جميع الحقوق محفوظة.":"© Coach Zeyad. All rights reserved.",
-"مكان صورة خلفية من الجيم":"Gym background image placeholder","للأعلى":"Back to top"
-};
-const placeholders={"اكتب اسمك":"Enter your name","01xxxxxxxxx":"01xxxxxxxxx","name@example.com":"name@example.com"};
-const selectOptions={"اختر الباقة":"Choose a plan","الباقة الشهرية - 400 جنيه":"Monthly Plan - 400 EGP","باقة 3 شهور - 1100 جنيه":"3-Month Plan - 1100 EGP","باقة 6 شهور - 2000 جنيه":"6-Month Plan - 2000 EGP"};
-let currentLang="ar";
-function setLanguage(lang){
- currentLang=lang;const en=lang==="en";
- document.documentElement.lang=lang;document.documentElement.dir=en?"ltr":"rtl";document.body.dir=en?"ltr":"rtl";
- document.getElementById("langToggle").textContent=en?"عربي":"EN";
- const reverse=Object.fromEntries(Object.entries(translations).map(([ar,eng])=>[eng,ar]));
- const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
- while(walker.nextNode()){
-  const node=walker.currentNode;
-  if(node.parentElement.closest("script,style"))continue;
-  const raw=node.nodeValue.trim();if(!raw)continue;
-  const translated=en?translations[raw]:reverse[raw];
-  if(translated)node.nodeValue=node.nodeValue.replace(raw,translated);
- }
- document.querySelectorAll("input[placeholder]").forEach(el=>{if(en)el.dataset.arPlaceholder??=el.placeholder;el.placeholder=en?(placeholders[el.dataset.arPlaceholder]||el.dataset.arPlaceholder):el.dataset.arPlaceholder||el.placeholder});
- const opts=document.querySelectorAll("#packageSelect option");
- opts.forEach(o=>{if(en){o.dataset.arText??=o.textContent;o.textContent=selectOptions[o.dataset.arText]||o.dataset.arText}else if(o.dataset.arText)o.textContent=o.dataset.arText});
- document.title=en?"Coach Zeyad | Online Coaching":"كوتش زياد | تدريب أونلاين";
- const form=document.getElementById("orderForm");form.querySelector('[name="subject"]').value=en?"New subscription request - Coach Zeyad":"طلب اشتراك جديد - كوتش زياد";
- form.querySelector('[name="from_name"]').value="Coach Zeyad Website";
-}
-document.getElementById("langToggle").addEventListener("click",()=>setLanguage(currentLang==="ar"?"en":"ar"));
-</script>
-<script>
-const hd=document.getElementById('hd'),rg=document.getElementById('rg');
-function s(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('on',y>40);rg.style.strokeDashoffset=157*(1-Math.min(1,y/h))}
-addEventListener('scroll',s,{passive:true});s();
-document.getElementById('up').onclick=()=>scrollTo({top:0,behavior:'smooth'});
-const nv=document.getElementById('nv');document.getElementById('bg').onclick=()=>nv.classList.toggle('open');
-nv.querySelectorAll('a').forEach(a=>a.onclick=()=>nv.classList.remove('open'));
-
-document.querySelectorAll('.choose-plan').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.pk .card').forEach(card=>card.classList.remove('selected'));a.closest('.card').classList.add('selected');document.getElementById('packageSelect').value=a.dataset.plan}));
-const orderForm=document.getElementById('orderForm');
-orderForm.addEventListener('submit',async e=>{
- e.preventDefault();
- const btn=document.getElementById('sendOrder'),status=document.getElementById('formStatus');
- btn.disabled=true;btn.textContent='جارٍ الإرسال...';status.textContent='';
- try{
-  const response=await fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(orderForm)});
-  const result=await response.json();
-  if(result.success){status.textContent='تم إرسال طلبك بنجاح. هنتواصل معاك قريبًا.';orderForm.reset();}
-  else{status.textContent='حصلت مشكلة أثناء الإرسال. جرّب تاني أو ابعتلنا على واتساب.';}
- }catch(err){status.textContent='تعذر الاتصال. ابعتلنا على واتساب وهنساعدك.';}
- finally{btn.disabled=false;btn.textContent='إرسال طلب الاشتراك';}
-});
-</script>
-</body>
-</html>
+const plans=document.querySelectorAll('.choose');plans.forEach(b=>b.addEventListener('click',()=>{document.getElementById('packageSelect').value=b.dataset.plan;document.getElementById('contact').scrollIntoView({behavior:'smooth'});}));
+const form=document.getElementById('orderForm');form.addEventListener('submit',async e=>{e.preventDefault();const btn=document.getElementById('sendOrder'),status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='جارٍ الإرسال...';status.textContent='';try{const res=await fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(form)});const data=await res.json();if(data.success){status.textContent='تم إرسال طلبك بنجاح. هنتواصل معاك قريبًا.';form.reset();}else status.textContent='حصلت مشكلة أثناء الإرسال. جرّب تاني أو تواصل معنا على واتساب.';}catch(err){status.textContent='تعذر الاتصال. تواصل معنا على واتساب.';}finally{btn.disabled=false;btn.textContent='إرسال طلب الاشتراك';}});
+let en=false;document.getElementById('lang').addEventListener('click',()=>{en=!en;document.getElementById('lang').textContent=en?'عربي':'EN';document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.querySelector('nav').innerHTML=en?'<a href="#about">Coaching</a><a href="#packages">Plans</a><a href="#contact">Contact</a>':'<a href="#about">عن التدريب</a><a href="#packages">الباقات</a><a href="#contact">تواصل</a>';});
+</script></body></html>
